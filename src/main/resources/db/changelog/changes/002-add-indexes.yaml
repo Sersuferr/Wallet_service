@@ -1,0 +1,12 @@
+databaseChangeLog:
+  - changeSet:
+      id: 2
+      author: wallet-service
+      changes:
+        - createIndex:
+            indexName: idx_wallets_created_at
+            tableName: wallets
+            columns:
+              - column:
+                  name: created_at
+                  descending: true
